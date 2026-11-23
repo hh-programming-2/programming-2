@@ -11,7 +11,7 @@ The exam grade counts for 40% of the final grade, whereas the exercise grade cou
 | 50%- 59%         | 1          |
 | 0% - 49%         | 0          |
 
-Further assessment details can be found in the [material](https://github.com/hh-programming-2/programming-2?tab=readme-ov-file#-assesment).
+Further assessment details can be found in the [material](./1-course-practicalities.md#assesment).
 
 The exam consist of following types of tasks:
 
@@ -23,14 +23,14 @@ The exam is done in Moodle **without any external materials**. In small coding t
 
 The focus is on the following topics, **study them well**:
 
-- The purpose of inheritance and interfaces, and how to use them in code. Study the [materials](../README.md#week-4).
+- The purpose of inheritance and interfaces, and how to use them in code. Study the [materials](./4-inheritance-interfaces.md).
   - How to define (in code) an interface with a method and a class implementing the interface.
   - How to define (in code) a superclass and a subclass inheriting it.
-- The purpose of `HashMap`, `ArrayList`, and array data structures, and how to use them in code. Study the [materials](../README.md#week-2).
-- The purpose of streams and lambdas and how to use the common stream operations, such as `map` and `filter`, in code. Study the [materials](../README.md#week-5).
-- The purpose of unit testing and how to implement simple unit tests with JUnit. Study the [materials](../README.md#week-3).
+- The purpose of `HashMap`, `ArrayList`, and array data structures, and how to use them in code. Study the [materials](./2-map.md).
+- The purpose of streams and lambdas and how to use the common stream operations, such as `map` and `filter`, in code. Study the [materials](./5-streams.md).
+- The purpose of unit testing and how to implement simple unit tests with JUnit. Study the [materials](./3-unit-testing.md).
   - How to define (in code) a JUnit test class and a test method with `assertEquals` assertions.
-- The basics of database programming with Java and the purpose of the DAO pattern. Study the [materials](../README.md#week-6).
+- The basics of database programming with Java and the purpose of the DAO pattern. Study the [materials](./6-databases.md).
 
 The following topics are **excluded from the exam**:
 

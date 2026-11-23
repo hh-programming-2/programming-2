@@ -40,7 +40,7 @@ Based on the weekly exercise points (8 weeks and 5 points from each week), you'l
 
 ```java
 // totalExercisePoints = week1Points + ... + week8Points
-public double calculateExerciseGrade(double totalExercisePoints) {
+public int calculateExerciseGrade(double totalExercisePoints) {
   if (totalExercisePoints < 8) {
     return 0;
   }

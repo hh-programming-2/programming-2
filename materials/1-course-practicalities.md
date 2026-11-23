@@ -49,7 +49,7 @@ public double calculateExerciseGrade(double totalExercisePoints) {
 }
 ```
 
-Based on the exam points, you'll get and **exam grade** based on the [following formula](./materials/exam-instructions.md).
+Based on the exam points, you'll get and **exam grade** based on the [following formula](./exam-instructions.md).
 
 60% of the final grade is based on the exercise grade and 40% on the exam grade. That is, the final grade is calculated using the following formula:
 
@@ -61,7 +61,7 @@ public int calculateFinalGrade(int exerciseGrade, int examGrade) {
 
 ### Exam
 
-Read the [exam instructions](./materials/exam-instructions.md) to learn more about the exam.
+Read the [exam instructions](./exam-instructions.md) to learn more about the exam.
 
 ## Workload
 

@@ -11,7 +11,7 @@ $$
 
 > _"Maps are data structures stores a collection of key-value pairs. Each key is unique and allows for quick access to values. A real life example of a map could be storing the grades for students in a class (student name is key, grade is value)."_
 >
-> [Data Structures & Algorithms, Google](https://techdevguide.withgoogle.com/paths/data-structures-and-algorithms/)
+> [Data Structures & Algorithms (Google)](https://techdevguide.withgoogle.com/paths/data-structures-and-algorithms/)
 
 ## Recommended materials
 

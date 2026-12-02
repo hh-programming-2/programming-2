@@ -1,10 +1,10 @@
 # Streams and lambdas
 
-> _"The **Stream API** is probably the second most important feature added to Java SE 8, after the **lambda expressions**. In a nutshell, the Stream API is about providing an implementation of the well known map-filter-reduce algorithm to the JDK._
+> _"The **Stream API** is probably the second most important feature added to Java SE 8, after the **lambda expressions**. In a nutshell, the Stream API is about providing an implementation of the well-known map-filter-reduce algorithm to the JDK._
 >
 > _The Collections Framework is about storing and organizing your data in the memory of your JVM. You can see the Stream API as a companion framework to the Collections Framework, to process this data in a very efficient way. Indeed, you can open a stream on a collection to process the data it contains."_
 >
-> Processing Data in Memory Using the Stream API. https://dev.java/learn/api/streams/map-filter-reduce/
+> [Processing Data in Memory Using the Stream API (Java)](https://dev.java/learn/api/streams/map-filter-reduce/)
 
 ## Recommended materials
 

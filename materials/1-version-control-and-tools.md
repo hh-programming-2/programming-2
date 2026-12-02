@@ -3,9 +3,9 @@
 > [!WARNING]  
 > Exercises require a Java version between 21 and 25.
 
-In the first week of the course, we will get acquainted with the tools we will be using throughout the remainder of the course. Our goal is to enable the application to run smoothly outside of the code editor and to automate if needed, the building, dependency installation, packaging, and testing of the application. 
+In the first week of the course, we will get acquainted with the tools we will be using throughout the remainder of the course. Our goal is to enable the application to run smoothly outside of the code editor and, if needed, to automate the building, dependency installation, packaging, and testing of the application. 
 
-You can use any coding editor during the course, but the use of [Visual Studio Code](https://code.visualstudio.com/) is highly recommended, and it will be used in all the lesson examples. Instructions on setting up Visual Studio Code for Java can be found in the materials below. Note that, **using generative AI tools (e.g., ChatGPT or Copilot) to generate solutions directly is strictly forbidden** and considered plagiarism. If you are using Visual Studio Code's GitHub Copilot extension or some other code generation autocomplete extension, make sure they are disabled. 
+You can use any coding editor during the course, but the use of [Visual Studio Code](https://code.visualstudio.com/) is highly recommended, and it will be used in all the lesson examples. Instructions on setting up Visual Studio Code for Java can be found in the materials below. Note that **using generative AI tools (e.g., ChatGPT or Copilot) to generate solutions directly is strictly forbidden** and considered plagiarism. If you are using Visual Studio Code's GitHub Copilot extension or some other code generation autocomplete extension, make sure they are disabled. 
 
 Git version control will be used in this course for distributing assignments, submitting them, and for automatic evaluation. In future courses and in working life, you will likely use version control as an essential part of daily work.
 
@@ -17,7 +17,7 @@ Command-line/terminal:
 
 > _"In your development process, you'll undoubtedly be required to run some commands in the terminal (or on the "command line" — these are effectively the same thing). This article provides an introduction to the terminal, the essential commands you'll need to enter into it, how to chain commands together, and how to add your own command line interface (CLI) tools."_
 >
-> [Command line crash course. mdn web docs.](https://developer.mozilla.org/en-US/docs/Learn/Tools_and_testing/Understanding_client-side_tools/Command_line)
+> [Command line crash course (MDN)](https://developer.mozilla.org/en-US/docs/Learn/Tools_and_testing/Understanding_client-side_tools/Command_line)
 
 Git:
 

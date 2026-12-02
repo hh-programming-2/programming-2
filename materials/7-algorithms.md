@@ -1,8 +1,8 @@
 # Data structures and algorithms
 
-> _"A process or set of rules to be followed in calculations or other problem-solving operations, especially by a computer."_
+> _"An Algorithm is a set of step-by-step instructions for solving a problem or completing a task, similar to a recipe. In computing, algorithms tell a computer how to process inputs such as data to produce an output, such as a decision, prediction, or sorted list."_
 >
-> Oxford Languages
+> [What is an Algorithm? (Stanford University)](https://hai.stanford.edu/ai-definitions/what-is-an-algorithm)
 
 ## Recommended materials
 
